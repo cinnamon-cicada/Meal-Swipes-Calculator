@@ -15,6 +15,19 @@ h2 {
     color: #777;
 }
 
+/* A quiet notice in the bottom-left corner, in the page's grey mono */
+.copyright {
+    position: fixed;
+    left: 14px;
+    bottom: 10px;
+    z-index: 1;
+    font-size: 0.7rem;
+    color: #777;
+    letter-spacing: 0.04em;
+    pointer-events: none;
+    user-select: none;
+}
+
 /* Background lives on its own layer so it can sway without moving the page */
 body::before {
     content: "";
